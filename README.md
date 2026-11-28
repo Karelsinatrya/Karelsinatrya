@@ -16,6 +16,10 @@ Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Ma
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=Karelsinatrya&show_icons=true&theme=tokyonight&hide_border=true)
 
+### 🎮 Pacman
+
+<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg">
+
 ### 🎮 Games I Play
 
 - 🐉 [Monster Hunter Outlanders](https://www.gematsu.com/games/monster-hunter-outlanders)
