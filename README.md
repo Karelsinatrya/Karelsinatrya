@@ -18,7 +18,7 @@ Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Ma
 
 ### 🎮 Pacman
 
-<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg"
+<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg">
 
 ### 🎮 Games I Play
 
@@ -28,6 +28,6 @@ Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Ma
 - 🧟 [Left 4 Dead](https://store.steampowered.com/app/500/Left_4_Dead/)
 - 🌌 [A Space for the Unbound](https://store.epicgames.com/p/a-space-for-the-unbound-57e666)
 
-🤝 Connect
+### 🤝 Connect
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/_karelicious?fqnt=MWI3cjRwdHNsMng4dw==)
