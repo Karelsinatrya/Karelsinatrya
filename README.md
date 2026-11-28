@@ -1,15 +1,15 @@
-Hi there, I'm Karel 👋
+### 🧑‍💻 About Anjas Karel Sinatrya
 
 <img src="https://github.com/Karelsinatrya.png" width="150" alt="Karel" style="border-radius:50%">
 
 Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Main Game Besar-Besaran. 🚀
 
-🧑‍💻 About Me
-🎓 Mahasiswa Teknik Informatika di Enkanomiya University
-🌱 Lagi belajar Bahasa Java and C++
-🔭 Lagi ngerjain Projek PBO 
-👯 Belum Terbuka buat kolaborasi project
-📫 Kontak: -
+- 🧑‍💻 About Me
+- 🎓 Mahasiswa Teknik Informatika di Enkanomiya University
+- 🌱 Lagi belajar Bahasa Java and C++
+- 🔭 Lagi ngerjain Projek PBO 
+- 👯 Belum Terbuka buat kolaborasi project
+- 📫 Kontak: -
 
 
  ### 📊 GitHub Stats
@@ -18,7 +18,7 @@ Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Ma
 
 ### 🎮 Pacman
 
-<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg">
+<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg"
 
 ### 🎮 Games I Play
 
