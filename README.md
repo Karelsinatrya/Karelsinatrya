@@ -1,26 +1,33 @@
-### 🧑‍💻 About Anjas Karel Sinatrya
+## 🧑‍💻 About Anjas Karel Sinatrya
 
-<img src="https://github.com/Karelsinatrya.png" width="150" alt="Karel" style="border-radius:50%">
+<p align="center">
+  <img src="https://github.com/Karelsinatrya.png" width="150" alt="Karel">
+</p>
 
 Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Main Game Besar-Besaran. 🚀
+
+<p align="center">
+  <img src="https://media1.tenor.com/m/sIUCDOvnJoMAAAAC/anime-rimuru.gif" width="300" alt="anime">
+</p>
 
 - 🧑‍💻 About Me
 - 🎓 Mahasiswa Teknik Informatika di Enkanomiya University
 - 🌱 Lagi belajar Bahasa Java and C++
-- 🔭 Lagi ngerjain Projek PBO 
+- 🔭 Lagi ngerjain Projek PBO
 - 👯 Belum Terbuka buat kolaborasi project
 - 📫 Kontak: -
 
+<h2 align="center">🛠️ Tech Stack</h2>
 
- ### 📊 GitHub Stats
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,git,github,vscode,python&theme=dark" alt="tech stack" />
+</p>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Karelsinatrya&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg">
+</p>
 
-### 🎮 Pacman
-
-<img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Karelsinatrya/Karelsinatrya/output/pacman-contribution-graph.svg">
-
-### 🎮 Games I Play
+## 🎮 Games I Play
 
 - 🐉 [Monster Hunter Outlanders](https://www.gematsu.com/games/monster-hunter-outlanders)
 - ⭐ [Brawl Stars](https://supercell.com/en/games/brawlstars/)
@@ -28,6 +35,9 @@ Mahasiswa yang lagi belajar ngoding dan lagi bikin project kecil-kecilan lalu Ma
 - 🧟 [Left 4 Dead](https://store.steampowered.com/app/500/Left_4_Dead/)
 - 🌌 [A Space for the Unbound](https://store.epicgames.com/p/a-space-for-the-unbound-57e666)
 
-### 🤝 Connect
+<h3 align="center">🤝 Connect</h3>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/_karelicious?fqnt=MWI3cjRwdHNsMng4dw==)
+<p align="center">
+  <a href="https://www.instagram.com/_karelicious"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+  <a href="https://github.com/Karelsinatrya"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+</p>
